@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+polars
+pyarrow
+fastparquet
+optuna
+catboost
+notebook
